@@ -1,19 +1,19 @@
 # spotify playlists
 
-a read-only playlist import plugin for nuclear. paste a public spotify playlist
+a read-only playlist import plugin for sonarium. paste a public spotify playlist
 link and get its track list as a local playlist.
 
 - reads the public embed page at `open.spotify.com/embed/playlist/<id>`. no
   oauth, no account, no api key
 - keeps titles, artists, durations and the playlist cover
 - skips tracks spotify marks unplayable, plus local files and podcast episodes
-- tracks are metadata only: nuclear matches them against your streaming
+- tracks are metadata only: sonarium matches them against your streaming
   providers when you play the playlist
 - contacts only `open.spotify.com`, through `api.Http.fetch`
 
 ## install
 
-install **spotify playlists** from the nuclear plugin store. the playlists
+install **spotify playlists** from the sonarium plugin store. the playlists
 provider shows up in the playlist import flow; paste a link there.
 
 ## supported links
