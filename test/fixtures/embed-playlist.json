@@ -1,0 +1,95 @@
+{
+  "props": {
+    "pageProps": {
+      "state": {
+        "data": {
+          "entity": {
+            "type": "playlist",
+            "name": "  Test Playlist  ",
+            "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+            "coverArt": {
+              "sources": [
+                {
+                  "height": 640,
+                  "width": 640,
+                  "url": "https://mosaic.scdn.co/640/test-cover"
+                },
+                {
+                  "height": 300,
+                  "width": 300,
+                  "url": "https://mosaic.scdn.co/300/test-cover"
+                },
+                {
+                  "height": 60,
+                  "width": 60,
+                  "url": "https://mosaic.scdn.co/60/test-cover"
+                }
+              ]
+            },
+            "trackList": [
+              {
+                "uri": "spotify:track:5tM6eTpydHiDAeyUOcDNHm",
+                "uid": "uid-ligature-marks",
+                "title": "  Ligature Marks  ",
+                "subtitle": "Meshuggah",
+                "duration": 313017,
+                "isPlayable": true,
+                "audioPreview": {
+                  "format": "MP3_96",
+                  "url": "https://p.scdn.co/mp3-preview/test-1"
+                },
+                "entityType": "track"
+              },
+              {
+                "uri": "spotify:track:6AkUaYmKQMW7EhzqPqYB5n",
+                "uid": "uid-broken-cog",
+                "title": "Broken Cog",
+                "subtitle": "Meshuggah,\u00a0Fredrik Thordendal",
+                "duration": 335146,
+                "isPlayable": true,
+                "entityType": "track"
+              },
+              {
+                "uri": "spotify:track:5akICC6GXajp4LYiC9FQp9",
+                "uid": "uid-kaleidoscope",
+                "title": "Kaleidoscope",
+                "subtitle": "Meshuggah",
+                "duration": 247004,
+                "isPlayable": true,
+                "entityType": "track"
+              },
+              {
+                "uri": "spotify:track:0000000000000000000000",
+                "uid": "uid-unplayable",
+                "title": "Unplayable Track",
+                "subtitle": "Some Artist",
+                "duration": 180000,
+                "isPlayable": false,
+                "playabilityReason": "NOT_PLAYABLE",
+                "entityType": "track"
+              },
+              {
+                "uri": "spotify:local:Meshuggah:Nothing:Stengah:180",
+                "uid": "uid-local",
+                "title": "Stengah",
+                "subtitle": "Meshuggah",
+                "duration": 180000,
+                "isPlayable": true,
+                "entityType": "track"
+              },
+              {
+                "uri": "spotify:episode:1111111111111111111111",
+                "uid": "uid-episode",
+                "title": "An Episode",
+                "subtitle": "A Podcast",
+                "duration": 3600000,
+                "isPlayable": true,
+                "entityType": "episode"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
